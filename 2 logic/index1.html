@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css" />
+  </head>
+  <body>
+    <!-- logic  createaccount -->
+    <section class="logic">
+      <div class="container">
+        <form action="" id="form">
+          <h1>Create Account</h1>
+
+          <div class="input-group">
+            <label for="username">Username</label>
+            <!-- //getting username -->
+            <input type="text" id="username" name="username" />
+            <div class="error"></div>
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email</label>
+            <!-- //getting email -->
+            <input type="email" id="email" name="email" />
+            <div class="error"></div>
+          </div>
+
+          <div class="input-group">
+            <label for="password">Password</label>
+            <div class="password-box">
+               <!-- //getting pasword -->
+              <input type="password" id="password" name="password" />
+              <span class="eye" onclick="togglePassword('password', this)"
+                >👁</span
+              >
+            </div>
+            <div class="error"></div>
+          </div>
+
+          <div class="input-group">
+            <label for="cpassword">Confirm Password</label>
+            <div class="password-box">
+                <!-- //getting confirm password -->
+              <input type="password" id="cpassword" name="cpassword" />
+              <span class="eye" onclick="togglePassword('cpassword', this)">👁</span>
+            </div>
+            <div class="error"></div>
+          </div>
+          <button type="submit">Login</button>
+        </form>
+        <script src="indexl.js"></script>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+body{
+    background: rgb(118, 189, 190);
+    /* background: linear-gradient(0deg, rgb(49, 171, 173) 0%, rgb(235, 166, 165) 86%); */
+    background-attachment: fixed;
+    margin:0;
+    font-family: 'Poppins', sans-serif; 
+    min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+#form{
+    width:400px;
+    margin:  0  ;
+    background-color: whitesmoke;
+    border-radius: 5px;
+    padding:30px;
+}
+
+h1{
+    text-align: center;
+    color:#792099;
+}
+#form button{
+    background-color: #792099;
+    color:white;
+    border: 1px solid #792099;
+    border-radius: 5px;
+    padding:10px;
+    margin:20px 0px;
+    cursor:pointer;
+    font-size:20px;
+    width:100%;
+}
+.input-group{
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.input-group input{
+    border-radius: 5px;
+    font-size:20px;
+    margin-top:5px;
+    padding:10px;
+    border:1px solid rgb(34,193,195) ;
+}
+.input-group input:focus{
+     outline:none;
+  border-color:#792099;
+  box-shadow:0 0 0 2px rgba(121,32,153,0.15);
+}
+.input-group .error{
+    color:rgb(242, 18, 18);
+    font-size:16px;
+    margin-top: 5px;
+}
+/* dynamic class add in js  */
+.input-group.success input{
+    border-color: #0cc477;
+}
+
+.input-group.error input{
+    border-color:rgb(206, 67, 67);
+}
+ .eye{
+  transition: 0.2s ease;
+}
+.eye:hover{
+  transform: scale(1.1);
+}
+.password-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-box input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.eye {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+@media (max-width: 480px) {
+  #form{
+    width:90%;
+    padding:20px;
+  }
+
+  .input-group input{
+    font-size:16px;
+  }
+
+  #form button{
+    font-size:18px;
+  }
+}

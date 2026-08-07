@@ -1,101 +1,233 @@
-body{
-    background: rgb(118, 189, 190);
-    /* background: linear-gradient(0deg, rgb(49, 171, 173) 0%, rgb(235, 166, 165) 86%); */
-    background-attachment: fixed;
+/* Reset */
+*{
     margin:0;
-    font-family: 'Poppins', sans-serif; 
-    min-height:100vh;
-  display:flex;
-  justify-content:center;
-  align-items:center;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
 }
+
+/* Body */
+body{
+    background:linear-gradient(0deg,rgb(100, 71, 182) 0%,rgb(184, 170, 174) 86%);
+    background-attachment:fixed;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+/* Container */
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Form */
 #form{
-    width:400px;
-    margin:  0  ;
-    background-color: whitesmoke;
-    border-radius: 5px;
+    width:100%;
+    max-width:420px;
+    background:whitesmoke;
+    border-radius:8px;
     padding:30px;
+    box-shadow:0 8px 25px rgba(0,0,0,.2);
 }
 
 h1{
-    text-align: center;
+    text-align:center;
     color:#792099;
+    margin-bottom:20px;
 }
-#form button{
-    background-color: #792099;
-    color:white;
-    border: 1px solid #792099;
-    border-radius: 5px;
-    padding:10px;
-    margin:20px 0px;
-    cursor:pointer;
-    font-size:20px;
-    width:100%;
-}
+
+/* Input Group */
 .input-group{
     display:flex;
-    flex-direction: column;
-    margin-bottom: 15px;
+    flex-direction:column;
+    margin-bottom:18px;
 }
+
+.input-group label{
+    font-weight:600;
+    margin-bottom:6px;
+}
+
 .input-group input{
-    border-radius: 5px;
-    font-size:20px;
-    margin-top:5px;
-    padding:10px;
-    border:1px solid rgb(34,193,195) ;
+    width:100%;
+    border-radius:5px;
+    font-size:18px;
+    padding:12px;
+    border:1px solid rgb(34,193,195);
+    transition:.3s;
 }
+
 .input-group input:focus{
-     outline:none;
-  border-color:#792099;
-  box-shadow:0 0 0 2px rgba(121,32,153,0.15);
+    outline:none;
+    border-color:#792099;
+    box-shadow:0 0 0 2px rgba(121,32,153,.15);
 }
+
+/* Error */
 .input-group .error{
-    color:rgb(242, 18, 18);
-    font-size:16px;
-    margin-top: 5px;
+    color:red;
+    font-size:14px;
+    margin-top:5px;
 }
-/* dynamic class add in js  */
+
+/* Success & Error Border */
 .input-group.success input{
-    border-color: #0cc477;
+    border-color:#0cc477;
 }
 
 .input-group.error input{
-    border-color:rgb(206, 67, 67);
-}
- .eye{
-  transition: 0.2s ease;
-}
-.eye:hover{
-  transform: scale(1.1);
-}
-.password-box {
-  position: relative;
-  display: flex;
-  align-items: center;
+    border-color:#dc3545;
 }
 
-.password-box input {
-  width: 100%;
-  padding-right: 40px;
+/* Password Box */
+.password-box{
+    position:relative;
 }
 
-.eye {
-  position: absolute;
-  right: 10px;
-  cursor: pointer;
-  font-size: 18px;
+.password-box input{
+    padding-right:45px;
 }
-@media (max-width: 480px) {
-  #form{
-    width:90%;
-    padding:20px;
-  }
 
-  .input-group input{
-    font-size:16px;
-  }
-
-  #form button{
+.eye{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
     font-size:18px;
-  }
+    transition:.3s;
+}
+
+.eye:hover{
+    color:#792099;
+    transform:translateY(-50%) scale(1.1);
+}
+
+/* Button */
+#form button{
+    width:100%;
+    padding:12px;
+    background:#792099;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#form button:hover{
+    background:#5d1677;
+}
+
+/* ========================= */
+/* Laptop (1024px and below) */
+/* ========================= */
+
+@media (max-width:1024px){
+
+    #form{
+        max-width:420px;
+    }
+
+}
+
+/* ========================= */
+/* Tablet (768px and below) */
+/* ========================= */
+
+@media (max-width:768px){
+
+    body{
+        padding:25px;
+    }
+
+    #form{
+        max-width:380px;
+        padding:25px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    .input-group input{
+        font-size:16px;
+        padding:10px;
+    }
+
+    #form button{
+        font-size:17px;
+    }
+
+}
+
+/* ========================= */
+/* Mobile (480px and below) */
+/* ========================= */
+
+@media (max-width:480px){
+
+    body{
+        padding:15px;
+    }
+
+    #form{
+        max-width:100%;
+        padding:20px;
+    }
+
+    h1{
+        font-size:24px;
+    }
+
+    .input-group label{
+        font-size:15px;
+    }
+
+    .input-group input{
+        font-size:15px;
+        padding:10px;
+    }
+
+    .eye{
+        font-size:16px;
+        right:12px;
+    }
+
+    #form button{
+        font-size:16px;
+        padding:10px;
+    }
+
+}
+
+/* ========================= */
+/* Small Mobile (360px) */
+/* ========================= */
+
+@media (max-width:360px){
+
+    h1{
+        font-size:22px;
+    }
+
+    .input-group input{
+        font-size:14px;
+        padding:9px;
+    }
+
+    #form{
+        padding:18px;
+    }
+
+    #form button{
+        font-size:15px;
+    }
+
 }

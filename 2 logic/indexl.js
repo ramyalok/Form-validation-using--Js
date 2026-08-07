@@ -80,7 +80,7 @@ function validateInputs() {
 function setError(element, message) {
  //const inputgroup = element.parentElement;
  const inputgroup = element.closest(".input-group");
-  const errorElement = inputgroup.querySelector(".error");
+ const errorElement = inputgroup.querySelector(".error");
 
   errorElement.innerText = message;
   inputgroup.classList.add("error");
